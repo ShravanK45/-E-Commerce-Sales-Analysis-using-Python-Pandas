@@ -30,7 +30,7 @@ This project focuses on performing **Exploratory Data Analysis (EDA)** on an E-C
 
 ## 📂 Dataset Information
 
-The dataset contains transactional sales information including:
+The dataset **Sample Superstore** contains transactional sales information including:
 
 - Order ID
 - Order Date
@@ -87,23 +87,22 @@ Some important insights extracted from the dataset include:
 
 ## 📷 Project Screenshots
 
-### Dataset Overview
+### Profit By Month
 
-<img src="Screenshots/dataset_overview.png" width="900">
+<img src="Screenshots/profit_by_month.png" width="900">
 
-### Sales Analysis
+### Profit By Subcategory
 
-<img src="Screenshots/sales_analysis.png" width="900">
+<img src="Screenshots/profit_by_subcategory.png" width="900">
 
-### Profit Analysis
+### Sales By Category
 
-<img src="Screenshots/profit_analysis.png" width="900">
+<img src="Screenshots/sales_by_category.png" width="900">
 
-### Correlation Heatmap
+### Sales By Month
 
-<img src="Screenshots/correlation_heatmap.png" width="900">
+<img src="Screenshots/sales_by_month.png" width="900">
 
-*(Replace these images with your own screenshots.)*
 
 ---
 
@@ -113,48 +112,20 @@ Some important insights extracted from the dataset include:
 E-Commerce-Sales-Analysis/
 │
 ├── Dataset/
-│   └── ecommerce_sales.csv
+│   └── Sample - Superstore.csv
 │
 ├── Notebook/
-│   └── ECommerce_Sales_Analysis.ipynb
+│   └── e-commerce_eda.ipynb
 │
 ├── Screenshots/
-│   ├── dataset_overview.png
-│   ├── sales_analysis.png
-│   ├── profit_analysis.png
-│   └── correlation_heatmap.png
+│   ├── profit_by_month.png
+│   ├── profit_by_subcategory.png
+│   ├── sales_by_category.png
+│   └── sales_by_monthp.png
 │
 ├── README.md
 │
 └── requirements.txt
-```
-
----
-
-## 🚀 How to Run
-
-1. Clone this repository
-
-```bash
-git clone https://github.com/yourusername/E-Commerce-Sales-Analysis.git
-```
-
-2. Navigate to the project folder
-
-```bash
-cd E-Commerce-Sales-Analysis
-```
-
-3. Install required libraries
-
-```bash
-pip install pandas numpy matplotlib seaborn
-```
-
-4. Launch Jupyter Notebook
-
-```bash
-jupyter notebook
 ```
 
 ---
@@ -185,7 +156,7 @@ jupyter notebook
 
 **Shravan Kundap**
 
-📧 Email: your-email@example.com
+📧 Email: shravankundap@gmail.com
 
 💼 LinkedIn: https://linkedin.com/in/shravankundap
 
